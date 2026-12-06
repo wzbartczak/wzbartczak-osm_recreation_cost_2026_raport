@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Proszę cytować raport i model zgodnie z poniższymi danymi. Please cite the report and model using the information below."
+title: "Ile kosztowałoby odtworzenie OpenStreetMap?"
+authors:
+  - family-names: Barczak
+    given-names: Włodzimierz
+version: "2.3"
+date-released: 2026-12-03
+license: CC-BY-4.0
+abstract: "Trzy scenariusze kosztów budowy globalnej bazy geograficznej, opracowania wybranego oprogramowania i pięciu lat utrzymania w warunkach komercyjnych. OpenStreetMap stanowi punkt odniesienia. Porównywalność funkcji i jakości danych pozostaje niezweryfikowana."

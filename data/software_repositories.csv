@@ -1,0 +1,21 @@
+repository,group,url
+openstreetmap-website,Platforma i API,https://github.com/openstreetmap/openstreetmap-website.git
+cgimap,Platforma i API,https://github.com/zerebubuth/openstreetmap-cgimap.git
+osmdbt,Platforma i API,https://github.com/openstreetmap/osmdbt.git
+Overpass-API,Platforma i API,https://github.com/drolbr/Overpass-API.git
+iD,Edycja,https://github.com/openstreetmap/iD.git
+JOSM,Edycja,https://github.com/JOSM/josm.git
+StreetComplete,Edycja,https://github.com/streetcomplete/StreetComplete.git
+Every Door,Edycja,https://github.com/Zverik/every_door.git
+osm2pgsql,Przetwarzanie,https://github.com/osm2pgsql-dev/osm2pgsql.git
+libosmium,Przetwarzanie,https://github.com/osmcode/libosmium.git
+Nominatim,Wyszukiwanie,https://github.com/osm-search/Nominatim.git
+Mapnik,Mapa rastrowa,https://github.com/mapnik/mapnik.git
+mod_tile,Mapa rastrowa,https://github.com/openstreetmap/mod_tile.git
+openstreetmap-carto,Mapa rastrowa,https://github.com/openstreetmap-carto/openstreetmap-carto.git
+planetiler,Kafelki wektorowe,https://github.com/onthegomap/planetiler.git
+tilemaker,Kafelki wektorowe,https://github.com/systemed/tilemaker.git
+OSMCha frontend,Kontrola jakości,https://github.com/OSMCha/osmcha-frontend.git
+OSMCha backend,Kontrola jakości,https://github.com/OSMCha/osmcha-django.git
+Osmose backend,Kontrola jakości,https://github.com/osmose-qa/osmose-backend.git
+Osmose frontend,Kontrola jakości,https://github.com/osmose-qa/osmose-frontend.git

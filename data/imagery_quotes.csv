@@ -1,0 +1,11 @@
+area,vendor,product,archive_native,tasking_native,currency,usd_per_native,archive_usd_km2,tasking_usd_km2,source,notes
+urban,SkyWatch,30-49 cm optical,19,29,USD,1,19,29,https://skywatch.com/data-pricing/,Starting prices; product-specific rights unconfirmed
+urban,Geopera,KOMPSAT-3A 40 cm,7.9,17,EUR,1.0894,8.60626,18.5198,https://geopera.com/pricing,Approximate EUR display converted at ECB rate on 2026-11-30; original price in AUD
+urban,XRTech,31-50 cm optical,13,20,USD,1,13,20,https://xrtechgroup.com/satellite-imagery-pricing-archive-new-tasking-costs/,Minimum 25 km2 archive and 100 km2 tasking
+suburban_rural,SkyWatch,50-99 cm optical,10,12,USD,1,10,12,https://skywatch.com/data-pricing/,Starting prices; product-specific rights unconfirmed
+suburban_rural,Planet,SkySat 50 cm class,6,12,USD,1,6,12,https://www.planet.com/pricing/satellite-tasking/,Planet Select archive and flexible point tasking; large-area collects quoted separately
+suburban_rural,Satellogic,70 or 99 cm native,4,8,USD,1,4,8,https://satellogic.com/products/multispectral-imagery/,Standard area coverage tasking; 50 cm ortho can be super-resolution
+suburban_rural,XRTech,51-80 cm optical,5,8,USD,1,5,8,https://xrtechgroup.com/satellite-imagery-pricing-archive-new-tasking-costs/,Minimum 25 km2 archive and 100 km2 tasking
+sparse,SkyWatch,1-8 m optical,2.5,3.5,USD,1,2.5,3.5,https://skywatch.com/data-pricing/,Starting prices; exact product resolution varies
+sparse,LAND INFO,SPOT 6 1.5 m pan-sharpened,2.5,3.5,USD,1,2.5,3.5,https://landinfo.com/wp-content/uploads/Imagery_LandInfo_202601-1.pdf,January 2026 price list; minimum 25 km2 archive and 100 km2 new collection
+sparse,XRTech,1-2 m optical,1,2,USD,1,1,2,https://xrtechgroup.com/satellite-imagery-pricing-archive-new-tasking-costs/,Minimum 25 km2 archive and 100 km2 tasking

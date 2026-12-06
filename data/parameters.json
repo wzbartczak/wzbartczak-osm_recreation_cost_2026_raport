@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "title": "Ile kosztowałoby odtworzenie OpenStreetMap?",
+    "version": "2.3",
+    "date": "2026-12-03",
+    "currency": "USD, constant 2026 prices",
+    "author": "Włodzimierz Barczak",
+    "snapshot_global": "2026-11-30T00:59:14Z",
+    "snapshot_class_counts": "2026-11-28 (author archive, independent verification pending)",
+    "snapshot_infra_subsample": "2026-10-15",
+    "snapshot_infra_extension": "2026-12-03T00:59:28Z",
+    "ai_assistance": "ChatGPT (OpenAI, GPT-6) and GLM-5.3 (Z.ai, via CloudFerro Sherlock); see report.md / raport.md, Section / Rozdzial 17"
+  },
+  "population": {
+    "taginfo_global_recorded": {
+      "nodes": 11028405003,
+      "ways": 1237889020,
+      "relations": 15377534,
+      "tagged_nodes": 300521015
+    },
+    "buildings": 715441914,
+    "roads": 270308197,
+    "amenity_shop_sum": 42796840,
+    "other_ways_proxy": 253500000,
+    "other_nodes_proxy": 258000000,
+    "infra_tag_subset": {
+      "amenity=bench": 3437646,
+      "amenity=waste_basket": 1264147,
+      "amenity=bicycle_parking": 948559,
+      "amenity=shelter": 691780,
+      "amenity=recycling": 590231,
+      "amenity=toilets": 525351,
+      "amenity=post_box": 413447,
+      "amenity=drinking_water": 369864,
+      "amenity=vending_machine": 371887,
+      "amenity=parking_entrance": 284864,
+      "amenity=fountain": 203136
+    },
+    "infra_total_expert": 20000000,
+    "infra_tag_extension": {
+      "poi": {
+        "amenity=bicycle_rental": 94999,
+        "amenity=bicycle_repair_station": 24091,
+        "amenity=charging_station": 212592,
+        "amenity=give_box": 1578,
+        "amenity=taxi": 52594,
+        "amenity=telephone": 74266,
+        "amenity=ticket_validator": 15508
+      },
+      "other_nodes": {
+        "emergency=assembly_point": 16754,
+        "emergency=siren": 26296,
+        "highway=elevator": 51001,
+        "highway=speed_display": 5671,
+        "leisure=fitness_station": 64455,
+        "man_made=monitoring_station": 59976,
+        "railway=level_crossing": 1006610,
+        "railway=subway_entrance": 54190,
+        "railway=train_station_entrance": 14787
+      }
+    },
+    "indoor_share_expert": 0.03
+  },
+  "field": {
+    "cost_2019_usd": 2.12,
+    "cpi_2019_annual": 255.657,
+    "cpi_2026_oct": 337.511
+  },
+  "land_km2": 148940000,
+  "areas": {
+    "urban": {
+      "fraction": 0.01,
+      "gsd_m": 0.49,
+      "archive_usd_km2": 13.54,
+      "tasking_usd_km2": 22.51
+    },
+    "suburban_rural": {
+      "fraction": 0.24,
+      "gsd_m": 0.75,
+      "archive_usd_km2": 6.25,
+      "tasking_usd_km2": 10.0
+    },
+    "sparse": {
+      "fraction": 0.75,
+      "gsd_m": 3.0,
+      "archive_usd_km2": 2.0,
+      "tasking_usd_km2": 3.0
+    }
+  },
+  "unit_cost_usd": {
+    "low": {
+      "buildings": 0.33,
+      "roads": 0.33,
+      "poi": 0.16,
+      "infrastructure": 0.16,
+      "other_ways": 0.33,
+      "other_nodes": 0.11
+    },
+    "reference": {
+      "buildings": 1.69,
+      "roads": 0.98,
+      "poi": 0.65,
+      "infrastructure": 0.79,
+      "other_ways": 1.30,
+      "other_nodes": 0.33
+    },
+    "high": {
+      "buildings": 3.06,
+      "roads": 1.96,
+      "poi": 1.30,
+      "infrastructure": 1.30,
+      "other_ways": 2.61,
+      "other_nodes": 0.65
+    }
+  },
+  "unit_cost_work_estimate": {
+    "wage_usd_hour": 39.13,
+    "wage_source": "S27",
+    "seconds_per_unit": {
+      "roads": {"low": 30, "reference": 90, "high": 180},
+      "poi": {"low": 15, "reference": 60, "high": 120},
+      "infrastructure": {"low": 15, "reference": 73, "high": 120},
+      "other_ways": {"low": 30, "reference": 120, "high": 240},
+      "other_nodes": {"low": 10, "reference": 30, "high": 60}
+    },
+    "method": "Section 7.3 of the reports documents the time assumptions, pilot benchmarks, and building rate calculations."
+  },
+  "update_rate": {
+    "buildings": 0.01,
+    "roads": 0.03,
+    "poi": 0.12,
+    "infrastructure": 0.06,
+    "other_ways": 0.02,
+    "other_nodes": 0.05
+  },
+  "software_labor": {
+    "developer_salary_usd_year": 135980,
+    "reference_wage_share": 0.692,
+    "high_pay_multiplier": 2.4
+  },
+  "scenarios": {
+    "low": {
+      "label": "Low",
+      "years_creation": 4,
+      "growth": 0.04,
+      "software_usd": 43000000,
+      "software_additions_person_months_expert": {"server_automation": 12, "moderation_tools": 4},
+      "field_verify": {
+        "buildings": 0,
+        "roads": 0,
+        "poi": 0,
+        "infrastructure": 0,
+        "other_ways": 0,
+        "other_nodes": 0
+      },
+      "field_new": {
+        "buildings": 0,
+        "roads": 0,
+        "poi": 0,
+        "infrastructure": 0,
+        "other_ways": 0,
+        "other_nodes": 0
+      },
+      "update_cost_share": {
+        "buildings": 0.2,
+        "roads": 0.3,
+        "poi": 0.45,
+        "infrastructure": 0.4,
+        "other_ways": 0.25,
+        "other_nodes": 0.35
+      },
+      "retask_area_share": {
+        "urban": 0.06,
+        "suburban_rural": 0.015,
+        "sparse": 0.003
+      },
+      "tech": {
+        "creation_vcpu": 1200,
+        "maint_vcpu": 700,
+        "creation_fte": 8,
+        "maint_fte": 12,
+        "ssd_tb": 20,
+        "annual_egress_tb": 2000
+      }
+    },
+    "reference": {
+      "label": "Reference",
+      "years_creation": 6,
+      "growth": 0.06,
+      "software_usd": 83000000,
+      "software_additions_person_months_expert": {"server_automation": 24, "moderation_tools": 8},
+      "field_verify": {
+        "buildings": 0,
+        "roads": 0.002,
+        "poi": 0.02,
+        "infrastructure": 0.04,
+        "other_ways": 0.005,
+        "other_nodes": 0.01
+      },
+      "field_new": {
+        "buildings": 0,
+        "roads": 0,
+        "poi": 0.02,
+        "infrastructure": 0.05,
+        "other_ways": 0.005,
+        "other_nodes": 0.01
+      },
+      "update_cost_share": {
+        "buildings": 0.25,
+        "roads": 0.35,
+        "poi": 0.5,
+        "infrastructure": 0.5,
+        "other_ways": 0.3,
+        "other_nodes": 0.4
+      },
+      "retask_area_share": {
+        "urban": 0.09,
+        "suburban_rural": 0.025,
+        "sparse": 0.005
+      },
+      "tech": {
+        "creation_vcpu": 2200,
+        "maint_vcpu": 1400,
+        "creation_fte": 12,
+        "maint_fte": 24,
+        "ssd_tb": 50,
+        "annual_egress_tb": 5000
+      }
+    },
+    "high": {
+      "label": "High",
+      "years_creation": 8,
+      "growth": 0.08,
+      "software_usd": 139000000,
+      "software_additions_person_months_expert": {"server_automation": 48, "moderation_tools": 16},
+      "field_verify": {
+        "buildings": 0.02,
+        "roads": 0.05,
+        "poi": 0.15,
+        "infrastructure": 0.25,
+        "other_ways": 0.03,
+        "other_nodes": 0.08
+      },
+      "field_new": {
+        "buildings": 0,
+        "roads": 0.02,
+        "poi": 0.25,
+        "infrastructure": 0.5,
+        "other_ways": 0.03,
+        "other_nodes": 0.08
+      },
+      "update_cost_share": {
+        "buildings": 0.3,
+        "roads": 0.4,
+        "poi": 0.6,
+        "infrastructure": 0.6,
+        "other_ways": 0.35,
+        "other_nodes": 0.5
+      },
+      "retask_area_share": {
+        "urban": 0.12,
+        "suburban_rural": 0.04,
+        "sparse": 0.008
+      },
+      "tech": {
+        "creation_vcpu": 3500,
+        "maint_vcpu": 2200,
+        "creation_fte": 20,
+        "maint_fte": 40,
+        "ssd_tb": 90,
+        "annual_egress_tb": 9000
+      }
+    }
+  },
+  "cloud": {
+    "usd_per_four_vcpu_month": 101.49,
+    "s3_usd_gb_month": 0.023,
+    "ssd_usd_gb_month": 0.08,
+    "egress_usd_gb": 0.09,
+    "staff_usd_fte_year_expert": 200000,
+    "image_copies": 2.5,
+    "image_bands": 4,
+    "image_bytes_per_sample": 1,
+    "image_compression_ratio": 2.0
+  },
+  "control": {
+    "pakistan_road_usd_per_km2_min": 0.45,
+    "pakistan_road_usd_per_km2_max": 0.89,
+    "freetown_usd_per_property_reference": 5.0
+  }
+}

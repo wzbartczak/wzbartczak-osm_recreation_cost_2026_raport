@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "title": "Ile kosztowałoby odtworzenie OpenStreetMap?",
+    "version": "2.3",
+    "date": "2026-12-03",
+    "currency": "USD, constant 2026 prices",
+    "author": "Włodzimierz Barczak",
+    "snapshot_global": "2026-11-30T00:59:14Z",
+    "snapshot_class_counts": "2026-11-28 (author archive, independent verification pending)",
+    "snapshot_infra_subsample": "2026-10-15",
+    "snapshot_infra_extension": "2026-12-03T00:59:28Z",
+    "ai_assistance": "ChatGPT (OpenAI, GPT-6) and GLM-5.3 (Z.ai, via CloudFerro Sherlock); see report.md / raport.md, Section / Rozdzial 17"
+  },
+  "field_cost_usd": 2.8,
+  "amenity_infrastructure_observed": 9100912,
+  "other_infrastructure_expert": 10899088,
+  "infrastructure_tag_extension": {
+    "poi": 475628,
+    "other_nodes": 1299740
+  },
+  "counts": {
+    "buildings": 715441914,
+    "roads": 270308197,
+    "poi": 33220300,
+    "infrastructure": 21775368,
+    "other_ways": 253500000,
+    "other_nodes": 245801172
+  },
+  "image_tb": 164.3252972927947,
+  "areas_km2": {
+    "urban": 1489400.0,
+    "suburban_rural": 35745600.0,
+    "sparse": 111705000.0
+  },
+  "satellite_initial_by_area_usd": {
+    "urban": 20166476.0,
+    "suburban_rural": 223410000.0,
+    "sparse": 223410000.0
+  },
+  "satellite_initial_usd": 466986476.0,
+  "scenarios": {
+    "low": {
+      "name": "Low",
+      "years_creation": 4,
+      "growth": 0.04,
+      "model_work_units": {
+        "buildings": 715441914,
+        "roads": 270308197,
+        "poi": 33220300,
+        "infrastructure": 21122106.96,
+        "other_ways": 253500000,
+        "other_nodes": 245801172
+      },
+      "initial": {
+        "remote_data": 444685450.6636,
+        "field_verification": 0.0,
+        "field_discovery": 0.0,
+        "satellite_initial": 466986476.0,
+        "prelaunch_data_refresh": 5069163.0943128,
+        "prelaunch_satellite_refresh": 16757537.280000001,
+        "software": 43181306.67,
+        "creation_infrastructure": 8751793.820528112
+      },
+      "creation_cost_by_category": {
+        "buildings": 236095831.62,
+        "roads": 89201705.01,
+        "poi": 5315248.0,
+        "infrastructure": 3379537.1136000003,
+        "other_ways": 83655000.0,
+        "other_nodes": 27038128.92
+      },
+      "software_additions": {
+        "server_automation": 135980.0,
+        "moderation_tools": 45326.67
+      },
+      "field_verification_initial_by_category": {
+        "buildings": 0.0,
+        "roads": 0.0,
+        "poi": 0.0,
+        "infrastructure": 0.0,
+        "other_ways": 0.0,
+        "other_nodes": 0.0
+      },
+      "field_discovery_initial_by_category": {
+        "buildings": 0.0,
+        "roads": 0.0,
+        "poi": 0.0,
+        "infrastructure": 0.0,
+        "other_ways": 0.0,
+        "other_nodes": 0.0
+      },
+      "initial_total": 985431727.528441,
+      "annual": [
+        {
+          "year": 1,
+          "new_remote": 17787418.026544,
+          "new_field": 0.0,
+          "update_remote": 2534581.5471564,
+          "update_field": 0.0,
+          "satellite_refresh": 8378768.640000001,
+          "infrastructure": 2925713.455132028,
+          "total": 31626481.66883243
+        },
+        {
+          "year": 2,
+          "new_remote": 18498914.74760576,
+          "new_field": 0.0,
+          "update_remote": 2635964.809042656,
+          "update_field": 0.0,
+          "satellite_refresh": 8378768.640000001,
+          "infrastructure": 2935006.6151320282,
+          "total": 32448654.811780445
+        },
+        {
+          "year": 3,
+          "new_remote": 19238871.337509993,
+          "new_field": 0.0,
+          "update_remote": 2741403.401404362,
+          "update_field": 0.0,
+          "satellite_refresh": 8378768.640000001,
+          "infrastructure": 2944671.5015320284,
+          "total": 33303714.880446386
+        },
+        {
+          "year": 4,
+          "new_remote": 20008426.19101039,
+          "new_field": 0.0,
+          "update_remote": 2851059.5374605367,
+          "update_field": 0.0,
+          "satellite_refresh": 8378768.640000001,
+          "infrastructure": 2954722.983388028,
+          "total": 34192977.35185896
+        },
+        {
+          "year": 5,
+          "new_remote": 20808763.238650806,
+          "new_field": 0.0,
+          "update_remote": 2965101.9189589582,
+          "update_field": 0.0,
+          "satellite_refresh": 8378768.640000001,
+          "infrastructure": 2965176.524518268,
+          "total": 35117810.322128035
+        }
+      ],
+      "maintenance_total": 166689639.03504625,
+      "grand_total": 1152121366.5634873,
+      "field_total": 0.0,
+      "satellite_total": 525637856.47999996,
+      "tech_initial_breakdown": {
+        "compute": 1461456.0,
+        "object_storage": 453537.8205281133,
+        "ssd": 76800.0,
+        "egress": 360000.0,
+        "operations_staff": 6400000,
+        "total": 8751793.820528112
+      },
+      "retask_year_usd": 8378768.640000001
+    },
+    "reference": {
+      "name": "Reference",
+      "years_creation": 6,
+      "growth": 0.06,
+      "model_work_units": {
+        "buildings": 715441914,
+        "roads": 270308197,
+        "poi": 33220300,
+        "infrastructure": 21122106.96,
+        "other_ways": 253500000,
+        "other_nodes": 245801172
+      },
+      "initial": {
+        "remote_data": 1922942913.9783998,
+        "field_verification": 16171171.49872,
+        "field_discovery": 15248864.5904,
+        "satellite_initial": 466986476.0,
+        "prelaunch_data_refresh": 36354270.17209607,
+        "prelaunch_satellite_refresh": 40888051.38,
+        "software": 83524007.71,
+        "creation_infrastructure": 20737310.730792172
+      },
+      "creation_cost_by_category": {
+        "buildings": 1209096834.6599998,
+        "roads": 264902033.06,
+        "poi": 21593195.0,
+        "infrastructure": 16686464.4984,
+        "other_ways": 329550000.0,
+        "other_nodes": 81114386.76
+      },
+      "software_additions": {
+        "server_automation": 393005.78,
+        "moderation_tools": 131001.93
+      },
+      "field_verification_initial_by_category": {
+        "buildings": 0.0,
+        "roads": 1513725.9031999998,
+        "poi": 1860336.7999999998,
+        "infrastructure": 2365675.97952,
+        "other_ways": 3549000.0,
+        "other_nodes": 6882432.816000001
+      },
+      "field_discovery_initial_by_category": {
+        "buildings": 0.0,
+        "roads": 0.0,
+        "poi": 1860336.7999999998,
+        "infrastructure": 2957094.9743999997,
+        "other_ways": 3549000.0,
+        "other_nodes": 6882432.816000001
+      },
+      "initial_total": 2602853066.060408,
+      "annual": [
+        {
+          "year": 1,
+          "new_remote": 115376574.83870399,
+          "new_field": 914931.875424,
+          "update_remote": 11277037.7120316,
+          "update_field": 841052.34533376,
+          "satellite_refresh": 13629350.46,
+          "infrastructure": 5837642.455132028,
+          "total": 147876589.6866254
+        },
+        {
+          "year": 2,
+          "new_remote": 122299169.32902624,
+          "new_field": 969827.78794944,
+          "update_remote": 11953659.974753495,
+          "update_field": 891515.4860537855,
+          "satellite_refresh": 13629350.46,
+          "infrastructure": 5866097.935132029,
+          "total": 155609620.972915
+        },
+        {
+          "year": 3,
+          "new_remote": 129637119.4887678,
+          "new_field": 1028017.4552264063,
+          "update_remote": 12670879.573238704,
+          "update_field": 945006.4152170127,
+          "satellite_refresh": 13629350.46,
+          "infrastructure": 5896260.743932028,
+          "total": 163806634.13638195
+        },
+        {
+          "year": 4,
+          "new_remote": 137415346.65809387,
+          "new_field": 1089698.5025399907,
+          "update_remote": 13431132.347633027,
+          "update_field": 1001706.8001300335,
+          "satellite_refresh": 13629350.46,
+          "infrastructure": 5928233.3212600285,
+          "total": 172495468.08965695
+        },
+        {
+          "year": 5,
+          "new_remote": 145660267.45757952,
+          "new_field": 1155080.4126923901,
+          "update_remote": 14237000.288491009,
+          "update_field": 1061809.2081378354,
+          "satellite_refresh": 13629350.46,
+          "infrastructure": 5962124.253227709,
+          "total": 181705632.08012846
+        }
+      ],
+      "maintenance_total": 821493944.9657078,
+      "grand_total": 3424347011.026116,
+      "field_total": 43841839.41382594,
+      "satellite_total": 576021279.6800001,
+      "tech_initial_breakdown": {
+        "compute": 4019004.0,
+        "object_storage": 680306.7307921699,
+        "ssd": 288000.0,
+        "egress": 1350000.0,
+        "operations_staff": 14400000,
+        "total": 20737310.730792172
+      },
+      "retask_year_usd": 13629350.46
+    },
+    "high": {
+      "name": "High",
+      "years_creation": 8,
+      "growth": 0.08,
+      "model_work_units": {
+        "buildings": 715441914,
+        "roads": 270308197,
+        "poi": 33220300,
+        "infrastructure": 21775368,
+        "other_ways": 253500000,
+        "other_nodes": 245801172
+      },
+      "initial": {
+        "remote_data": 3611956453.1600003,
+        "field_verification": 183456640.892,
+        "field_discovery": 145230446.76,
+        "satellite_initial": 466986476.0,
+        "prelaunch_data_refresh": 143949622.5613152,
+        "prelaunch_satellite_refresh": 84009309.12,
+        "software": 140740544.0,
+        "creation_infrastructure": 45363435.641056225
+      },
+      "creation_cost_by_category": {
+        "buildings": 2189252256.84,
+        "roads": 529804066.12,
+        "poi": 43186390.0,
+        "infrastructure": 28307978.400000002,
+        "other_ways": 661635000.0,
+        "other_nodes": 159770761.8
+      },
+      "software_additions": {
+        "server_automation": 1305408.0,
+        "moderation_tools": 435136.0
+      },
+      "field_verification_initial_by_category": {
+        "buildings": 40064747.184,
+        "roads": 37843147.58,
+        "poi": 13952526.0,
+        "infrastructure": 15242757.6,
+        "other_ways": 21294000.0,
+        "other_nodes": 55059462.528000005
+      },
+      "field_discovery_initial_by_category": {
+        "buildings": 0.0,
+        "roads": 15137259.032,
+        "poi": 23254210.0,
+        "infrastructure": 30485515.2,
+        "other_ways": 21294000.0,
+        "other_nodes": 55059462.528000005
+      },
+      "initial_total": 4821692928.134372,
+      "annual": [
+        {
+          "year": 1,
+          "new_remote": 288956516.2528,
+          "new_field": 11618435.740799999,
+          "update_remote": 27552163.3920288,
+          "update_field": 8435242.248300001,
+          "satellite_refresh": 21002327.28,
+          "infrastructure": 9679618.455132028,
+          "total": 367244303.3690608
+        },
+        {
+          "year": 2,
+          "new_remote": 312073037.553024,
+          "new_field": 12547910.600063998,
+          "update_remote": 29756336.463391103,
+          "update_field": 9110061.628163999,
+          "satellite_refresh": 21002327.28,
+          "infrastructure": 9740117.175132029,
+          "total": 394229790.6997751
+        },
+        {
+          "year": 3,
+          "new_remote": 337038880.5572659,
+          "new_field": 13551743.448069118,
+          "update_remote": 32136843.38046239,
+          "update_field": 9838866.55841712,
+          "satellite_refresh": 21002327.28,
+          "infrastructure": 9805455.792732028,
+          "total": 423374117.01694655
+        },
+        {
+          "year": 4,
+          "new_remote": 364001991.0018472,
+          "new_field": 14635882.923914649,
+          "update_remote": 34707790.85089938,
+          "update_field": 10625975.883090489,
+          "satellite_refresh": 21002327.28,
+          "infrastructure": 9876021.499740029,
+          "total": 454849989.43949175
+        },
+        {
+          "year": 5,
+          "new_remote": 393122150.28199494,
+          "new_field": 15806753.557827821,
+          "update_remote": 37484414.11897133,
+          "update_field": 11476053.953737726,
+          "satellite_refresh": 21002327.28,
+          "infrastructure": 9952232.463308668,
+          "total": 488843931.6558405
+        }
+      ],
+      "maintenance_total": 2128542132.1811147,
+      "grand_total": 6950235060.315487,
+      "field_total": 480074983.1875849,
+      "satellite_total": 656007421.52,
+      "tech_initial_breakdown": {
+        "compute": 8525160.0,
+        "object_storage": 907075.6410562266,
+        "ssd": 691200.0,
+        "egress": 3240000.0,
+        "operations_staff": 32000000,
+        "total": 45363435.641056225
+      },
+      "retask_year_usd": 21002327.28
+    }
+  }
+}
