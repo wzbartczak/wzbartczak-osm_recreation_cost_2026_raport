@@ -2,7 +2,7 @@
 
 This analysis estimates the cost of building a global geospatial database, buying satellite imagery, developing selected software, and providing five years of maintenance. OpenStreetMap serves as the reference point. The calculations can be reproduced from the published model inputs.
 
-**Author:** Włodzimierz Barczak · **Report date:** 3 December 2026 · **Price basis:** EUR at constant 2026 prices.
+**Author:** Włodzimierz Bartczak · **Report date:** 3 December 2026 · **Price basis:** EUR at constant 2026 prices.
 
 **[Polish source report](raport.md)** · **[English translation](report.md)** · **[Model inputs](data/parameters.json)** · **[Source register](data/sources.csv)** · **[Results CSV in USD](results/summary.csv)**
 
@@ -88,10 +88,10 @@ The audit assigns each tagged OSM element to one category under a documented pri
 
 ## AI Assistance and Responsibility
 
-This research and repository were prepared by **Włodzimierz Barczak with assistance from ChatGPT (OpenAI, GPT-6) and [GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/) through CloudFerro Sherlock**. AI supported research and source discovery, methodology development, drafting and English editing, Python code development, and the preparation of tables and charts. The author remains responsible for source verification, the interpretation of results, and the published content. AI output is not treated as an independent source, and use of these tools does not imply endorsement by OpenAI, Z.ai, or CloudFerro. See [Section 17 of the report](report.md#17-ai-assistance-and-author-responsibility).
+This research and repository were prepared by **Włodzimierz Bartczak with assistance from ChatGPT (OpenAI, GPT-6) and [GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/) through CloudFerro Sherlock**. AI supported research and source discovery, methodology development, drafting and English editing, Python code development, and the preparation of tables and charts. The author remains responsible for source verification, the interpretation of results, and the published content. AI output is not treated as an independent source, and use of these tools does not imply endorsement by OpenAI, Z.ai, or CloudFerro. See [Section 17 of the report](report.md#17-ai-assistance-and-author-responsibility).
 
 ## License and Contact
 
 Report, documentation, model data, and charts: **[CC BY 4.0](LICENSE.md)**. Source code: **[MIT](LICENSE-CODE.md)**. Third-party sources retain their respective attribution and publication terms.
 
-**Author:** Włodzimierz Barczak · **Contact:** wlodzimierz.bartczak@openstreetmap.pl
+**Author:** Włodzimierz Bartczak · **Contact:** wlodzimierz.bartczak@openstreetmap.pl

@@ -1,6 +1,6 @@
 # Report Materials License
 
-Copyright (c) 2026 Włodzimierz Barczak.
+Copyright (c) 2026 Włodzimierz Bartczak.
 
 The report (`report.md`, `report/`), documentation, authored model data (`data/`, `results/`), and original figures (`figures/`) are made available under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
 

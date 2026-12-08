@@ -1,12 +1,12 @@
 # How Much Would It Cost to Recreate OpenStreetMap?
 
-<!-- Polish source SHA-256: 43a92fcae1fae398706e5c35ef0575686aa6d68bd44540830b0dbb7b784b4f88 -->
+<!-- Polish source SHA-256: c50be3e126da893be4ac09d6e8ccd238b015feacb4840ce9c1f3480f131d138d -->
 
 **Three cost scenarios for building a global geospatial database, developing selected software, and providing five years of maintenance**
 
 | Field | Value |
 |---|---|
-| Author | Włodzimierz Barczak |
+| Author | Włodzimierz Bartczak |
 | Contact | wlodzimierz.bartczak@openstreetmap.pl |
 | OpenStreetMap account | [Cristoffs](https://www.openstreetmap.org/user/Cristoffs) |
 | Report date | 3 December 2026 |
@@ -729,7 +729,7 @@ The `scripts/audit_planet.py` script counts OSM elements assigned to categories 
 
 ## 17. AI Assistance and Author Responsibility
 
-Włodzimierz Barczak prepared this report with assistance from **ChatGPT (OpenAI, GPT-6)** and **[GLM-5.3 (Z.ai)](https://www.cloudferro.com/products/managed-genai-services/)**, available through CloudFerro Sherlock.
+Włodzimierz Bartczak prepared this report with assistance from **ChatGPT (OpenAI, GPT-6)** and **[GLM-5.3 (Z.ai)](https://www.cloudferro.com/products/managed-genai-services/)**, available through CloudFerro Sherlock.
 
 AI tools helped find and analyze sources, develop the method, analyze data, edit the text, implement the model in Python, and prepare tables and figures. ChatGPT also helped critically review assumptions and the interpretation of results and run additional sensitivity calculations.
 

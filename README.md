@@ -1,6 +1,6 @@
 # Ile kosztowałoby odtworzenie OpenStreetMap? / How Much Would It Cost to Recreate OpenStreetMap?
 
-**Autor / Author:** Włodzimierz Barczak\
+**Autor / Author:** Włodzimierz Bartczak\
 **Data raportu / Report date:** 3 grudnia 2026 / 3 December 2026\
 **Poziom cen / Price basis:** EUR w stałych cenach z 2026 r. / EUR at constant 2026 prices
 
@@ -70,11 +70,11 @@ The builder runs offline and writes underlying results in USD to `results/`. The
 
 ## Wykorzystanie AI / AI assistance
 
-Opracowanie przygotował Włodzimierz Barczak przy wsparciu **ChatGPT (OpenAI, GPT-6)** oraz **[GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/)**, udostępnianego przez usługę CloudFerro Sherlock. AI wspierała analizę źródeł, opracowanie metodologii, redakcję, kod, tabele i wykresy. Autor odpowiada za weryfikację źródeł i opublikowaną treść. Użycie tych narzędzi nie oznacza zatwierdzenia wyników przez OpenAI, Z.ai ani CloudFerro.
+Opracowanie przygotował Włodzimierz Bartczak przy wsparciu **ChatGPT (OpenAI, GPT-6)** oraz **[GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/)**, udostępnianego przez usługę CloudFerro Sherlock. AI wspierała analizę źródeł, opracowanie metodologii, redakcję, kod, tabele i wykresy. Autor odpowiada za weryfikację źródeł i opublikowaną treść. Użycie tych narzędzi nie oznacza zatwierdzenia wyników przez OpenAI, Z.ai ani CloudFerro.
 
 W raporcie opisano [zakres wykorzystania AI](raport.md#17-wykorzystanie-sztucznej-inteligencji-i-odpowiedzialność-autora).
 
-Prepared by Włodzimierz Barczak with assistance from **ChatGPT (OpenAI, GPT-6)** and **[GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/)**, accessed through CloudFerro Sherlock. AI supported research, methodology, drafting, code, tables, and charts. The author is responsible for validating the sources and the published content. Use of these tools does not mean that OpenAI, Z.ai, or CloudFerro endorses the findings. See [the full statement on AI assistance](report.md#17-ai-assistance-and-author-responsibility).
+Prepared by Włodzimierz Bartczak with assistance from **ChatGPT (OpenAI, GPT-6)** and **[GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/)**, accessed through CloudFerro Sherlock. AI supported research, methodology, drafting, code, tables, and charts. The author is responsible for validating the sources and the published content. Use of these tools does not mean that OpenAI, Z.ai, or CloudFerro endorses the findings. See [the full statement on AI assistance](report.md#17-ai-assistance-and-author-responsibility).
 
 ## Licencja / License
 

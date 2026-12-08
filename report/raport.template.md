@@ -4,7 +4,7 @@
 
 | Pole | Wartość |
 |---|---|
-| Autor | Włodzimierz Barczak |
+| Autor | Włodzimierz Bartczak |
 | Kontakt | wlodzimierz.bartczak@openstreetmap.pl |
 | Konto OpenStreetMap | [Cristoffs](https://www.openstreetmap.org/user/Cristoffs) |
 | Data raportu | 3 grudnia 2026 r. |

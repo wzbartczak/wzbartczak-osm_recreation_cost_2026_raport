@@ -2,7 +2,7 @@
 
 Analiza szacuje koszty budowy globalnej bazy geograficznej, zakupu zobrazowań satelitarnych, opracowania wybranego oprogramowania i pięciu lat utrzymania. OpenStreetMap stanowi punkt odniesienia. Obliczenia można odtworzyć z opublikowanych parametrów modelu.
 
-**Autor:** Włodzimierz Barczak · **Data raportu:** 03.12.2026 · **Waluta wyników:** EUR w stałych cenach z 2026 r.
+**Autor:** Włodzimierz Bartczak · **Data raportu:** 03.12.2026 · **Waluta wyników:** EUR w stałych cenach z 2026 r.
 
 **[Polski raport źródłowy](raport.md)** · **[English translation](report.md)** · **[Model i założenia](data/parameters.json)** · **[Źródła](data/sources.csv)** · **[Dane wynikowe w USD](results/summary.csv)**
 
@@ -85,9 +85,9 @@ Skrypt przypisuje każdy oznaczony element OSM do jednej kategorii według jawne
 
 Raport, dokumentacja, dane modelowe i wykresy: **[CC BY 4.0](LICENSE.md)**. Kod źródłowy: **[MIT](LICENSE-CODE.md)**. O ile wyraźnie nie wskazano inaczej, wykorzystane statystyki i zewnętrzne źródła zachowują własne warunki publikacji.
 
-**Autor:** Włodzimierz Barczak · **Kontakt:** wlodzimierz.bartczak@openstreetmap.pl
+**Autor:** Włodzimierz Bartczak · **Kontakt:** wlodzimierz.bartczak@openstreetmap.pl
 
 
 ## Wykorzystanie AI
 
-Opracowanie przygotował **Włodzimierz Barczak przy wsparciu ChatGPT (OpenAI, GPT-6) oraz [GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/) za pośrednictwem usługi CloudFerro Sherlock**. Pomoc AI obejmowała analizę źródeł, metodologię, redakcję, przygotowanie kodu, tabel i wykresów. Autor odpowiada za interpretację, weryfikację źródeł i publikowaną treść. Materiał wygenerowany przez AI nie jest niezależnym źródłem dowodowym, a użycie tych narzędzi nie oznacza zatwierdzenia wyników przez OpenAI, Z.ai ani CloudFerro. Szczegóły: [rozdział 17 raportu](raport.md).
+Opracowanie przygotował **Włodzimierz Bartczak przy wsparciu ChatGPT (OpenAI, GPT-6) oraz [GLM-5.3](https://www.cloudferro.com/products/managed-genai-services/) za pośrednictwem usługi CloudFerro Sherlock**. Pomoc AI obejmowała analizę źródeł, metodologię, redakcję, przygotowanie kodu, tabel i wykresów. Autor odpowiada za interpretację, weryfikację źródeł i publikowaną treść. Materiał wygenerowany przez AI nie jest niezależnym źródłem dowodowym, a użycie tych narzędzi nie oznacza zatwierdzenia wyników przez OpenAI, Z.ai ani CloudFerro. Szczegóły: [rozdział 17 raportu](raport.md).

@@ -66,7 +66,7 @@ class BilingualRepositoryTests(unittest.TestCase):
             self.assertIn('GLM-5.3',content)
             self.assertIn('CloudFerro Sherlock',content)
             self.assertIn('Z.ai',content)
-            self.assertIn('Włodzimierz Barczak',content)
+            self.assertIn('Włodzimierz Bartczak',content)
         self.assertIn('responsible',en)
         self.assertIn('odpowiada',pl)
 
